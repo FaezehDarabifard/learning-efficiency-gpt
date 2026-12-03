@@ -8,7 +8,6 @@ The thesis starts from *Benchmarking Learning Efficiency in Deep Reservoir Compu
 
 | Notebook | What it does |
 | --- | --- |
-| `shakespeare_gpt.ipynb` | Bigram model vs small GPT on Tiny Shakespeare, following Karpathy's lecture (best validation loss 1.486) |
 | `bridge_task5.ipynb` | First run of the GPT on task 5 (basic question answering) |
 | `check_task5.ipynb` | Train vs test accuracy and error analysis on task 5 |
 | `task5_experiments.ipynb` | Longer training, right padding and a bigger model: accuracy 0.81 → 0.95 |
