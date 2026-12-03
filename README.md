@@ -18,7 +18,7 @@ The thesis starts from *Benchmarking Learning Efficiency in Deep Reservoir Compu
 
 - The GPT solves the simpler tasks (1, 2, 3, 5) and memorises the harder ones.
 - Left padding was the main bug: switching to right padding raised task-5 accuracy from 0.81 to 0.95.
-- The GPT's apparent learning-speed advantage came from having about 20× more parameters; at the paper's model size, the paper's ranking holds.
+- The GPT's apparent learning-speed advantage came from having about 20× more parameters; at the paper's model size, the paper's ranking holds (this check is described in the thesis).
 
 ## Requirements
 
